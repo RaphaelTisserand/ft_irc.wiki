@@ -1,1 +1,1 @@
-werwer
+- Quand on met /topic nom_du_chan nom_du_topic, le nom du topic prend le nom du chan dedans
